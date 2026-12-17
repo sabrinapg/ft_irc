@@ -1,0 +1,4 @@
+# Editors / OS
+.DS_Store
+.vscode/
+*.swp
