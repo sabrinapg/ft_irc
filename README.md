@@ -36,3 +36,12 @@ Part C: To be filled in when we're ready
 
 Resources so far:
 https://medium.com/@afatir.ahmedfatir/small-irc-server-ft-irc-42-network-7cee848de6f9
+https://www.rfc-editor.org/info/rfc1459/
+
+
+Some reccomendations:
+RFC1459 with verified corrections
+RFC 2811 - IRC Channel Management
+RFC 2812 - IRC Client Protocol
+
+The latter two were pubished in 2000 and update parts of the original 1993 specification. RFC 2812 is particularly relevant to ft_irc because it focuses on client-server communication.
