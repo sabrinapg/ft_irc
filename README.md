@@ -45,3 +45,10 @@ RFC 2811 - IRC Channel Management
 RFC 2812 - IRC Client Protocol
 
 The latter two were pubished in 2000 and update parts of the original 1993 specification. RFC 2812 is particularly relevant to ft_irc because it focuses on client-server communication.
+
+
+Also netcat for debugging / tcp or udp listener on local port - listen for connextions/ testing open ports
+
+Create a logger for IRC - it's built like vfprintf(perhaps?)
+
+
